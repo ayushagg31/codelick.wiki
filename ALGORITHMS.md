@@ -2,7 +2,7 @@
 ## Graph Algorithms
 ### [Kruskal Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Kruskal.C)
 ### [Prims Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Prim.C)
-### [DIjkatra Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Dijkstra.C)
+### [Dijkstra Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Dijkstra.C)
 ### [Kosaraju Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Kosaraju.C)
 ## Sorting Algorithms
 ### [Insertion Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/insertionsort.C)
