@@ -1,3 +1,5 @@
+# **Welcome to the codelick wiki!**
+
 ## Let's start with the **Basic Data Structure**
 ### **Stack**
 #### [Reverse Stack Data](https://github.com/ayushagg31/codelick/blob/master/DSA/Stack/rev_stack.C)
