@@ -1,23 +1,23 @@
 # **Welcome to the codelick wiki!**
 
 ## Let's start with the **Basic Data Structure**
-### **Stack**
-#### [Reverse Stack Data](https://github.com/ayushagg31/codelick/blob/master/DSA/Stack/rev_stack.C)
-#### [Infix to Postfix Conversion](https://github.com/ayushagg31/codelick/blob/master/DSA/Stack/inf2post.C)
-#### [Postfix Evaluation](https://github.com/ayushagg31/codelick/blob/master/DSA/Stack/postfix.C)
-### **Linked-List**
-#### [Create a Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/Creation.C)
-#### [Insert a node in the end of Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/insertion.C)
-#### [Add a node just before last node](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/lastnode.C)
-#### [Create a Search of a number in a Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/linklist1.C)
-#### [Sort a given Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/Sorted_linkedlist.C)
-#### [Circular Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/circular_linked_list.C)
-#### [Double Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/double_linkedlist.C)
-### **Queue**
-#### [Queue using array](https://github.com/ayushagg31/codelick/blob/master/DSA/Queue/createarrayqueue.C)
-#### [Queue using stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Queue/queue_using_2_stacks.C)
-### **Tree**
-#### [Binary Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/create_binary_tree.C)
-#### [Inorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_using_stack.C)
-#### [Binary Search Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst.C)
-#### [Tree Traversal](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/traversal.C)
+* Stack
+   * [Reverse Stack Data](https://github.com/ayushagg31/codelick/blob/master/DSA/Stack/rev_stack.C)
+   * [Infix to Postfix Conversion](https://github.com/ayushagg31/codelick/blob/master/DSA/Stack/inf2post.C)
+   * [Postfix Evaluation](https://github.com/ayushagg31/codelick/blob/master/DSA/Stack/postfix.C)
+* Linked-List
+   * [Create a Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/Creation.C)
+   * [Insert a node in the end of Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/insertion.C)
+   * [Add a node just before last node](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/lastnode.C)
+   * [Create a Search of a number in a Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/linklist1.C)
+   * [Sort a given Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/Sorted_linkedlist.C)
+   * [Circular Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/circular_linked_list.C)
+   * [Double Linked-list](https://github.com/ayushagg31/codelick/blob/master/DSA/Linked%20List/double_linkedlist.C)
+* Queue
+   * [Queue using array](https://github.com/ayushagg31/codelick/blob/master/DSA/Queue/createarrayqueue.C)
+   * [Queue using stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Queue/queue_using_2_stacks.C)
+* Tree
+   * [Binary Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/create_binary_tree.C)
+   * [Inorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_using_stack.C)
+   * [Binary Search Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst.C)
+   * [Tree Traversal](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/traversal.C)
