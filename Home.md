@@ -1,4 +1,4 @@
-# **Welcome to the codelick wiki!**
+
 
 ## Let's start with the **Basic Data Structure**
 * Stack
