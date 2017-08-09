@@ -3,6 +3,7 @@
   * [Kruskal Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Kruskal.C)
   * [Prims Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Prim.C)
   * [Dijkstra Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Dijkstra.C)
+  * [Bellman Ford Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Bellman_ford.C)
   * [Kosaraju Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Kosaraju.C)
 * Sorting Algorithms
   * [Insertion Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/insertionsort.C)
