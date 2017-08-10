@@ -5,6 +5,7 @@
   * [Dijkstra Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Dijkstra.C)
   * [Bellman Ford Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Bellman_ford.C)
   * [Floyd Warshall Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Floyd_warshall.C)
+  * [Topological Sort Algorithm] (https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/topological_sort.C)
   * [Kosaraju Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Kosaraju.C)
 * Sorting Algorithms
   * [Insertion Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/insertionsort.C)
