@@ -13,6 +13,7 @@
   * [Selection Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/selectionsort.C)
   * [Quick Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/quicksort.C)
   * [Merge Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/mergesort.C)
+  * [Heap Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/heapsort.C)
 * String Algorithms
   * [KMP Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/KMP.C)
   * [Z Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/Z_algo.C)
