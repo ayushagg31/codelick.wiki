@@ -25,3 +25,4 @@
   * [MO's Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/MO_Algo.C)
   * [Sieve Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/sieve.C)
   * [Median from Datastream](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/median_from_datastream.C)
+  * [Kadane's Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/Kadane_algo.C)
