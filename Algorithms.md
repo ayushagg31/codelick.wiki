@@ -7,6 +7,9 @@
   * [Floyd Warshall Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Floyd_warshall.C)
   * [Topological Sort Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/topological_sort.C)
   * [Kosaraju Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Kosaraju.C)
+  * Detect cycle in Undirected Graph
+      * [Using Disjoint-sets](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/detectcycle_with_disjointset.C)
+
 * Sorting Algorithms
   * [Insertion Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/insertionsort.C)
   * [Bubble Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/bububblesort.C)
