@@ -9,6 +9,8 @@
   * [Kosaraju Algorithm](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/Kosaraju.C)
   * Detect cycle in Undirected Graph
       * [Using Disjoint-sets](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/detectcycle_with_disjointset.C)
+ * Detect cycle in Directed Graph
+      * [Using colors](https://github.com/ayushagg31/codelick/blob/4f5e09a0d932b3c988e5f5844e80fd7f597224d0/DSA/Graph/cycleIn_directedGraph.C)
 
 * Sorting Algorithms
   * [Insertion Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/insertionsort.C)
