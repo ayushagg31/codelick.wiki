@@ -11,7 +11,7 @@
       * [Using Disjoint-sets](https://github.com/ayushagg31/codelick/blob/master/DSA/Graph/detectcycle_with_disjointset.C)
   * Detect cycle in Directed Graph
       * [Using colors](https://github.com/ayushagg31/codelick/blob/4f5e09a0d932b3c988e5f5844e80fd7f597224d0/DSA/Graph/cycleIn_directedGraph.C)
-  * [Tarzen's Algorithm for findind Cut-vertices](https://github.com/ayushagg31/codelick/blob/296843da56809f12098c84b5318f8b160b6188b7/DSA/Graph/Tarzen_For_articulation_points.C)
+  * [Tarzen's Algorithm for finding Cut-vertices](https://github.com/ayushagg31/codelick/blob/296843da56809f12098c84b5318f8b160b6188b7/DSA/Graph/Tarzen_For_articulation_points.C)
 * Sorting Algorithms
   * [Insertion Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/insertionsort.C)
   * [Bubble Sort](https://github.com/ayushagg31/codelick/blob/master/DSA/Sorting/bububblesort.C)
