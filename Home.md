@@ -19,5 +19,6 @@
 * Tree
    * [Binary Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/create_binary_tree.C)
    * [Inorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_using_stack.C)
-   * [Binary Search Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst.C)
+   * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
+   * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
    * [Tree Traversal](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/traversal.C)
