@@ -22,3 +22,9 @@
    * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
    * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
    * [Tree Traversal](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/traversal.C)
+   * [Count half node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
+   * [Count full node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
+   * [Count leaf node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_leaf_node.C)
+   * [Check whether two trees are identical or not]
+
+  
