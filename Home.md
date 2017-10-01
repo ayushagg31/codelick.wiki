@@ -18,14 +18,17 @@
    * [Queue using stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Queue/queue_using_2_stacks.C)
 * Trees
    * Binary Tree
-      * [Binary Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/create_binary_tree.C)
-   * [Inorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_using_stack.C)
-   * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
-   * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
-   * [Tree Traversal](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/traversal.C)
-   * [Count half node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
-   * [Count full node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
-   * [Count leaf node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_leaf_node.C)
-   * [Check whether two trees are identical or not]
+      * [Create a binary Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/create_binary_tree.C)
+      * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
+      * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
+      * [Tree Traversal recursive](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/traversal.C)
+      * Tree Traversal iterative
+           * [Inorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_using_stack.C)
+      * [Count half node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
+      * [Count full node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
+      * [Count leaf node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_leaf_node.C)
+      * Check whether two trees are identical or not
+           * [Iterative Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/identical_tree.C)
+           * [Recursive Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/identical_tree_recursive.C)
 
   
