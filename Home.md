@@ -30,5 +30,12 @@
       * Check whether two trees are identical or not
            * [Iterative Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/identical_tree.C)
            * [Recursive Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/identical_tree_recursive.C)
+      * Size of binary tree
+           * [Iterative Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/size_binary_tree.C)
+           * [Recursive Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/size_binary_tree_recur.C)
+      * Height of binary tree
+           * [Iterative Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/height_binary_tree.C)
+           * [Recursive Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/height_binary_tree_recur.C)
+
 
   
