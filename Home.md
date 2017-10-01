@@ -16,8 +16,9 @@
 * Queue
    * [Queue using array](https://github.com/ayushagg31/codelick/blob/master/DSA/Queue/createarrayqueue.C)
    * [Queue using stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Queue/queue_using_2_stacks.C)
-* Tree
-   * [Binary Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/create_binary_tree.C)
+* Trees
+   * Binary Tree
+      * [Binary Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/create_binary_tree.C)
    * [Inorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_using_stack.C)
    * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
    * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
