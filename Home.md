@@ -19,8 +19,6 @@
 * Trees
    * Binary Tree
       * [Create a binary Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/create_binary_tree.C)
-      * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
-      * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
       * [Tree Traversal recursive](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/traversal.C)
       * Tree Traversal iterative
            * [Inorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_using_stack.C)
@@ -38,6 +36,9 @@
       * Height of binary tree
            * [Iterative Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/height_binary_tree.C)
            * [Recursive Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/height_binary_tree_recur.C)
+   * Binary Search Tree
+      * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
+      * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
 
 
   
