@@ -41,6 +41,6 @@
    * Binary Search Tree
       * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
       * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
-
+      * [Lowest Common Ancestor in a binary search tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/lca_binary_search_tree.C)
 
   
