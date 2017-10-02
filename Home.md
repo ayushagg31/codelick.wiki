@@ -24,6 +24,7 @@
            * [Inorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_using_stack.C)
            * [Preorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/preorder_using_stack.C)
            * [Postorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/postorder_using_stack.C)
+      * [Inorder Morris Traversal](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/inorder_morris_traversal.C)
       * [Count half node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
       * [Count full node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
       * [Count leaf node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_leaf_node.C)
