@@ -37,6 +37,7 @@
       * Height of binary tree
            * [Iterative Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/height_binary_tree.C)
            * [Recursive Approach](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/height_binary_tree_recur.C)
+      * [Lowest common ancestor of a binary tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/lca_binary_tree.C)
    * Binary Search Tree
       * [Binary Search Tree Insertion](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_insertion.C)
       * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
