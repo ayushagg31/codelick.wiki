@@ -23,6 +23,8 @@
   * [KMP Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/KMP.C)
   * [Z Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/Z_algo.C)
   * [Manachers Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/Manachers.C)
+* Dynamic Programming
+  * [0/1 Knapsack](https://github.com/ayushagg31/codelick/blob/master/SPOJ/KNAPSACK.C)
 * Bit Manipulation
   * [Check for Set](https://github.com/ayushagg31/codelick/blob/master/DSA/Bit_Manipulation/check_for_set.C)
   * [Check for power of two](https://github.com/ayushagg31/codelick/blob/master/DSA/Bit_Manipulation/pow_of_2.C)
