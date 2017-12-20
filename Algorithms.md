@@ -25,6 +25,7 @@
   * [Manachers Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/Manachers.C)
 * Dynamic Programming
   * [0/1 Knapsack](https://github.com/ayushagg31/codelick/blob/master/SPOJ/KNAPSACK.C)
+  * [Minimum Edit Distance](https://github.com/ayushagg31/codelick/blob/bde40ace986d4c7a426cd55c586587f0d7b37582/DSA/Dynamic%20Programming/Min_editDistance.C)
 * Bit Manipulation
   * [Check for Set](https://github.com/ayushagg31/codelick/blob/master/DSA/Bit_Manipulation/check_for_set.C)
   * [Check for power of two](https://github.com/ayushagg31/codelick/blob/master/DSA/Bit_Manipulation/pow_of_2.C)
