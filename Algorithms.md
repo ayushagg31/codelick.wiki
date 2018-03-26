@@ -29,6 +29,8 @@
 * Bit Manipulation
   * [Check for Set](https://github.com/ayushagg31/codelick/blob/master/DSA/Bit_Manipulation/check_for_set.C)
   * [Check for power of two](https://github.com/ayushagg31/codelick/blob/master/DSA/Bit_Manipulation/pow_of_2.C)
+* Recursion and Backtracking
+  * [String Permutations](https://github.com/ayushagg31/codelick/blob/master/DSA/Backtracking/String_permute.C)
 * Random Algorithms
   * [MO's Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/MO_Algo.C)
   * [Sieve Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/sieve.C)
