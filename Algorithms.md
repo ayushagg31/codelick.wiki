@@ -31,6 +31,7 @@
   * [Check for power of two](https://github.com/ayushagg31/codelick/blob/master/DSA/Bit_Manipulation/pow_of_2.C)
 * Recursion and Backtracking
   * [String Permutations](https://github.com/ayushagg31/codelick/blob/master/DSA/Backtracking/String_permute.C)
+  * [Rat in a Maze](https://github.com/ayushagg31/codelick/blob/ca4767566fd7a7a03e60ff0d72663f61ce2dc5be/DSA/Backtracking/ratInaMaze.C)
   * [N Queens Problem](https://github.com/ayushagg31/codelick/blob/82c6b0e55939db436985adddedf6b9bbb3e34c6c/DSA/Backtracking/N-queen_problem.C)
 * Random Algorithms
   * [MO's Algo](https://github.com/ayushagg31/codelick/blob/master/DSA/Random-Algorithms/MO_Algo.C)
