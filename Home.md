@@ -27,7 +27,7 @@
            * [Preorder Traversal using Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/preorder_using_stack.C)
            * [Postorder Traversal using two Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/postorder_using_stack.C)
            * [Postorder Traversal using one Stack](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/postorder_using_one_stack.C)
-      * [Count half node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
+      * [Count half node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_half_node.C)
       * [Count full node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_full_node.C)
       * [Count leaf node in a tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/count_leaf_node.C)
       * Check whether two trees are identical or not
