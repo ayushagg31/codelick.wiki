@@ -53,5 +53,7 @@
       * [Binary Search Tree Searching](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/bst_search.C)
       * [Lowest Common Ancestor in a binary search tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/lca_binary_search_tree.C)
       * [Check if Binary Tree is Binary Search Tree](https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/is_binarysearch_tree.C) 
+      * [Largest Binary Search Tree]
+(https://github.com/ayushagg31/codelick/blob/master/DSA/Trees/LargestBST.cpp)
 
   
